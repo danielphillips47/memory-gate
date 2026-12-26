@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>memory gate</title><style>body{font:18px/1.6 system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1rem;color-scheme:light dark}</style></head><body>
+<h1>memory gate</h1>
+<p>A private, non-commercial tool with one user: its owner. It lets the owner's AI assistant read and add its own notes in one folder of the owner's Google Drive.</p>
+<p>It isn't offered to anyone else, and there is nothing to download or sign up for.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</body></html>

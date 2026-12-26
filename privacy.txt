@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>memory gate privacy policy</title><style>body{font:18px/1.6 system-ui,sans-serif;max-width:38rem;margin:3rem auto;padding:0 1rem;color-scheme:light dark}</style></head><body>
+<h1>Privacy policy</h1>
+<p>Last updated December 26, 2026.</p>
+<p><b>Who it's for.</b> memory gate is used only by its owner, with the owner's own Google account.</p>
+<p><b>What it reads.</b> With the owner's permission, it opens one notes folder in the owner's Google Drive, reads the notes there and adds new ones. Google's permission covers the whole Drive, but the tool only uses that folder.</p>
+<p><b>Where it goes.</b> The notes are passed to the owner's AI assistant, Claude, made by Anthropic, when the owner uses it. A copy of the notes and the Google sign-in are kept on the owner's own computer. The data is not sold, used for ads or shared with anyone else.</p>
+<p><b>Turning it off.</b> The owner can remove its access any time in the Google Account settings and delete the copy on the computer.</p>
+<p><a href="index.html">Back</a></p>
+</body></html>
